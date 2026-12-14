@@ -21,66 +21,84 @@ HEADERS = {
     )
 }
 
-DATE_HEADER_RE = re.compile(r"^(?:今日\s*)?(\d{1,2})/(\d{1,2})\s*\([日一二三四五六]\)$")
-ENTRY_RE = re.compile(r"^(?:普|護|輔12|輔15|限)\s+(\d{2}):(\d{2})$")
-
-
-def infer_year(month: int, now_taipei: datetime) -> int:
-    # Handle December -> January rollover cleanly
-    if now_taipei.month == 12 and month == 1:
-        return now_taipei.year + 1
-    if now_taipei.month == 1 and month == 12:
-        return now_taipei.year - 1
-    return now_taipei.year
+DATE_RE = re.compile(r"^(\d{4})/(\d{1,2})/(\d{1,2})$")
+TIME_RE = re.compile(r"^(\d{2}):(\d{2})$")
 
 
 def main():
     resp = requests.get(SOURCE_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
-    resp.encoding = "utf-8"
+    resp.encoding = resp.apparent_encoding or "utf-8"
 
     soup = BeautifulSoup(resp.text, "html.parser")
-    now_taipei = datetime.now(TAIPEI_TZ)
-
-    # Extract clean non-empty text lines in page order
-    lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
 
     entries = []
     current_date = None
-    i = 0
-    while i < len(lines):
-        line = lines[i]
 
-        date_match = DATE_HEADER_RE.match(line)
-        if date_match:
-            month = int(date_match.group(1))
-            day = int(date_match.group(2))
-            year = infer_year(month, now_taipei)
-            current_date = (year, month, day)
-            i += 1
+    # Parse table rows first (each date block or time/title row is in <tr><td>)
+    for tr in soup.find_all("tr"):
+        cells = [td.get_text(" ", strip=True) for td in tr.find_all(["th", "td"])]
+        cells = [c for c in cells if c]
+        if not cells:
             continue
 
-        entry_match = ENTRY_RE.match(line)
-        if entry_match and current_date and i + 1 < len(lines):
-            hour = int(entry_match.group(1))
-            minute = int(entry_match.group(2))
-            title = lines[i + 1]
+        # Check if any cell in the row is a YYYY/MM/DD date header
+        date_found = False
+        for c in cells:
+            m = DATE_RE.match(c)
+            if m:
+                current_date = (int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                date_found = True
+                break
+        if date_found and len(cells) == 1:
+            continue
 
-            # Guard against accidentally capturing the next date header or rating line as a title
-            if not DATE_HEADER_RE.match(title) and not ENTRY_RE.match(title):
-                start_taipei = datetime(
-                    current_date[0],
-                    current_date[1],
-                    current_date[2],
-                    hour,
-                    minute,
-                    tzinfo=TAIPEI_TZ,
-                )
-                entries.append((start_taipei, title))
-                i += 2
+        # Check for [HH:MM, Title] row
+        if current_date and len(cells) >= 2:
+            tm = TIME_RE.match(cells[0])
+            if tm:
+                hour, minute = int(tm.group(1)), int(tm.group(2))
+                title = cells[1].strip()
+                if title:
+                    start_taipei = datetime(
+                        current_date[0],
+                        current_date[1],
+                        current_date[2],
+                        hour,
+                        minute,
+                        tzinfo=TAIPEI_TZ,
+                    )
+                    entries.append((start_taipei, title))
+
+    # Fallback line-by-line scan if the page layout uses non-standard nested blocks
+    if not entries:
+        lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
+        current_date = None
+        i = 0
+        while i < len(lines):
+            dm = DATE_RE.match(lines[i])
+            if dm:
+                current_date = (int(dm.group(1)), int(dm.group(2)), int(dm.group(3)))
+                i += 1
                 continue
 
-        i += 1
+            tm = TIME_RE.match(lines[i])
+            if tm and current_date and i + 1 < len(lines):
+                hour, minute = int(tm.group(1)), int(tm.group(2))
+                title = lines[i + 1].strip()
+                if not DATE_RE.match(title) and not TIME_RE.match(title):
+                    start_taipei = datetime(
+                        current_date[0],
+                        current_date[1],
+                        current_date[2],
+                        hour,
+                        minute,
+                        tzinfo=TAIPEI_TZ,
+                    )
+                    entries.append((start_taipei, title))
+                    i += 2
+                    continue
+            i += 1
 
     # Deduplicate and sort chronologically
     seen = set()
@@ -92,12 +110,12 @@ def main():
             unique_entries.append((start_dt, title))
 
     if not unique_entries:
-        raise RuntimeError("No schedule entries parsed from http://stb.topmso.com.tw:8080/sys_dtv_epg-war/epgAction.do?method=getProgram&sdserviceId=92")
+        raise RuntimeError(f"No schedule entries parsed from {SOURCE_URL}")
 
     tv = ET.Element(
         "tv",
         {
-            "generator-info-name": "LSTime-Official-Scraper",
+            "generator-info-name": "LSTime-TopMSO-Scraper",
             "source-info-url": SOURCE_URL,
         },
     )
@@ -109,7 +127,6 @@ def main():
     for idx, (start_taipei, title) in enumerate(unique_entries):
         if idx + 1 < len(unique_entries):
             stop_taipei = unique_entries[idx + 1][0]
-            # Cap abnormal gaps at 4 hours just in case
             if stop_taipei <= start_taipei or (stop_taipei - start_taipei) > timedelta(hours=6):
                 stop_taipei = start_taipei + timedelta(hours=2)
         else:
