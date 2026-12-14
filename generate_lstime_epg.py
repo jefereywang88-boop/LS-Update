@@ -1,12 +1,16 @@
 from datetime import datetime, timedelta, timezone
+import re
 import xml.etree.ElementTree as ET
 
+from bs4 import BeautifulSoup
 import requests
 
-SOURCE_XML_URL = "https://epg.pw/api/epg.xml?channel_id=456566"
+SOURCE_URL = "https://www.lstime.com.tw/schedule"
 TARGET_CHANNEL_ID = "3c71776c71f61d96"
 TARGET_CHANNEL_NAME = "龍祥電影台"
-TZ = timezone(timedelta(hours=-7))
+
+TAIPEI_TZ = timezone(timedelta(hours=8))
+TARGET_TZ = timezone(timedelta(hours=-7))  # Fixed UTC-7 (BC year-round)
 OUTPUT_FILE = "lstime_epg.xml"
 
 HEADERS = {
@@ -17,27 +21,84 @@ HEADERS = {
     )
 }
 
+DATE_HEADER_RE = re.compile(r"^(?:今日\s*)?(\d{1,2})/(\d{1,2})\s*\([日一二三四五六]\)$")
+ENTRY_RE = re.compile(r"^(?:普|護|輔12|輔15|限)\s+(\d{2}):(\d{2})$")
 
-def convert_xmltv_dt_to_denver_no_offset(dt_str: str) -> str:
-    cleaned = dt_str.strip()
-    try:
-        dt = datetime.strptime(cleaned, "%Y%m%d%H%M%S %z")
-    except ValueError:
-        dt = datetime.strptime(cleaned[:14], "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
-    return dt.astimezone(TZ).strftime("%Y%m%d%H%M%S")
+
+def infer_year(month: int, now_taipei: datetime) -> int:
+    # Handle December -> January rollover cleanly
+    if now_taipei.month == 12 and month == 1:
+        return now_taipei.year + 1
+    if now_taipei.month == 1 and month == 12:
+        return now_taipei.year - 1
+    return now_taipei.year
 
 
 def main():
-    resp = requests.get(SOURCE_XML_URL, headers=HEADERS, timeout=30)
+    resp = requests.get(SOURCE_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
+    resp.encoding = "utf-8"
 
-    src_root = ET.fromstring(resp.content)
+    soup = BeautifulSoup(resp.text, "html.parser")
+    now_taipei = datetime.now(TAIPEI_TZ)
+
+    # Extract clean non-empty text lines in page order
+    lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
+
+    entries = []
+    current_date = None
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+
+        date_match = DATE_HEADER_RE.match(line)
+        if date_match:
+            month = int(date_match.group(1))
+            day = int(date_match.group(2))
+            year = infer_year(month, now_taipei)
+            current_date = (year, month, day)
+            i += 1
+            continue
+
+        entry_match = ENTRY_RE.match(line)
+        if entry_match and current_date and i + 1 < len(lines):
+            hour = int(entry_match.group(1))
+            minute = int(entry_match.group(2))
+            title = lines[i + 1]
+
+            # Guard against accidentally capturing the next date header or rating line as a title
+            if not DATE_HEADER_RE.match(title) and not ENTRY_RE.match(title):
+                start_taipei = datetime(
+                    current_date[0],
+                    current_date[1],
+                    current_date[2],
+                    hour,
+                    minute,
+                    tzinfo=TAIPEI_TZ,
+                )
+                entries.append((start_taipei, title))
+                i += 2
+                continue
+
+        i += 1
+
+    # Deduplicate and sort chronologically
+    seen = set()
+    unique_entries = []
+    for start_dt, title in sorted(entries, key=lambda x: x[0]):
+        key = (start_dt, title)
+        if key not in seen:
+            seen.add(key)
+            unique_entries.append((start_dt, title))
+
+    if not unique_entries:
+        raise RuntimeError("No schedule entries parsed from lstime.com.tw/schedule")
 
     tv = ET.Element(
         "tv",
         {
-            "generator-info-name": "LSTime-Standalone-EPG",
-            "source-info-url": SOURCE_XML_URL,
+            "generator-info-name": "LSTime-Official-Scraper",
+            "source-info-url": SOURCE_URL,
         },
     )
 
@@ -45,36 +106,34 @@ def main():
     dn_el = ET.SubElement(channel_el, "display-name")
     dn_el.text = TARGET_CHANNEL_NAME
 
-    count = 0
-    for prog in src_root.findall("programme"):
-        start_raw = prog.attrib.get("start", "")
-        stop_raw = prog.attrib.get("stop", "")
-        if not start_raw or not stop_raw:
-            continue
+    for idx, (start_taipei, title) in enumerate(unique_entries):
+        if idx + 1 < len(unique_entries):
+            stop_taipei = unique_entries[idx + 1][0]
+            # Cap abnormal gaps at 4 hours just in case
+            if stop_taipei <= start_taipei or (stop_taipei - start_taipei) > timedelta(hours=6):
+                stop_taipei = start_taipei + timedelta(hours=2)
+        else:
+            stop_taipei = start_taipei + timedelta(hours=2)
 
-        new_prog = ET.SubElement(
+        start_str = start_taipei.astimezone(TARGET_TZ).strftime("%Y%m%d%H%M%S")
+        stop_str = stop_taipei.astimezone(TARGET_TZ).strftime("%Y%m%d%H%M%S")
+
+        prog_el = ET.SubElement(
             tv,
             "programme",
             {
-                "start": convert_xmltv_dt_to_denver_no_offset(start_raw),
-                "stop": convert_xmltv_dt_to_denver_no_offset(stop_raw),
+                "start": start_str,
+                "stop": stop_str,
                 "channel": TARGET_CHANNEL_ID,
             },
         )
-
-        for child in prog:
-            new_child = ET.SubElement(new_prog, child.tag, child.attrib)
-            new_child.text = child.text
-
-        count += 1
-
-    if count == 0:
-        raise RuntimeError("No programme entries found in upstream epg.pw XML.")
+        title_el = ET.SubElement(prog_el, "title", {"lang": "zh"})
+        title_el.text = title
 
     tree = ET.ElementTree(tv)
     ET.indent(tree, space="  ")
     tree.write(OUTPUT_FILE, encoding="utf-8", xml_declaration=True)
-    print(f"Wrote {count} programmes to {OUTPUT_FILE}")
+    print(f"Wrote {len(unique_entries)} programmes to {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
