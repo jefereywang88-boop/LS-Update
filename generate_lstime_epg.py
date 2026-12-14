@@ -92,7 +92,7 @@ def main():
             unique_entries.append((start_dt, title))
 
     if not unique_entries:
-        raise RuntimeError("No schedule entries parsed from lstime.com.tw/schedule")
+        raise RuntimeError("No schedule entries parsed from http://stb.topmso.com.tw:8080/sys_dtv_epg-war/epgAction.do?method=getProgram&sdserviceId=92")
 
     tv = ET.Element(
         "tv",
