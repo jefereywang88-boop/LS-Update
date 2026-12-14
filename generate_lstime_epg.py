@@ -1,13 +1,12 @@
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
-from zoneinfo import ZoneInfo
 
 import requests
 
 SOURCE_XML_URL = "https://epg.pw/api/epg.xml?channel_id=456566"
 TARGET_CHANNEL_ID = "3c71776c71f61d96"
 TARGET_CHANNEL_NAME = "龍祥電影台"
-TZ = ZoneInfo("America/Denver")
+TZ = timezone(timedelta(hours=-7))
 OUTPUT_FILE = "lstime_epg.xml"
 
 HEADERS = {
