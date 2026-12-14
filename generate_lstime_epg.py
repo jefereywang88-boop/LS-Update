@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 import requests
 
-SOURCE_URL = "https://www.lstime.com.tw/schedule"
+SOURCE_URL = "http://stb.topmso.com.tw:8080/sys_dtv_epg-war/epgAction.do?method=getProgram&sdserviceId=92"
 TARGET_CHANNEL_ID = "3c71776c71f61d96"
 TARGET_CHANNEL_NAME = "龍祥電影台"
 
