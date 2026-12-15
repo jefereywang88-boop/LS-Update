@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261214104000" stop="20261214124000" channel="3c71776c71f61d96">
-    <title lang="zh">初一十五</title>
-  </programme>
-  <programme start="20261214124000" stop="20261214145500" channel="3c71776c71f61d96">
-    <title lang="zh">大追擊</title>
-  </programme>
-  <programme start="20261214145500" stop="20261214172000" channel="3c71776c71f61d96">
-    <title lang="zh">瘦虎肥龍</title>
-  </programme>
-  <programme start="20261214172000" stop="20261214194500" channel="3c71776c71f61d96">
-    <title lang="zh">一路有你</title>
-  </programme>
-  <programme start="20261214194500" stop="20261214214500" channel="3c71776c71f61d96">
-    <title lang="zh">殺之戀</title>
-  </programme>
-  <programme start="20261214214500" stop="20261215000000" channel="3c71776c71f61d96">
-    <title lang="zh">癡情快婿</title>
-  </programme>
-  <programme start="20261215000000" stop="20261215020000" channel="3c71776c71f61d96">
-    <title lang="zh">小生怕怕</title>
-  </programme>
-  <programme start="20261215020000" stop="20261215040000" channel="3c71776c71f61d96">
-    <title lang="zh">阿姨湯丸</title>
-  </programme>
-  <programme start="20261215040000" stop="20261215050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP3</title>
-  </programme>
-  <programme start="20261215050000" stop="20261215060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP4</title>
-  </programme>
-  <programme start="20261215060000" stop="20261215081500" channel="3c71776c71f61d96">
-    <title lang="zh">雙子神偷</title>
-  </programme>
-  <programme start="20261215081500" stop="20261215101500" channel="3c71776c71f61d96">
-    <title lang="zh">伙頭福星</title>
-  </programme>
   <programme start="20261215101500" stop="20261215121500" channel="3c71776c71f61d96">
     <title lang="zh">新羔羊醫生</title>
   </programme>
@@ -108,7 +72,43 @@
   <programme start="20261217060000" stop="20261217085500" channel="3c71776c71f61d96">
     <title lang="zh">盲探</title>
   </programme>
-  <programme start="20261217085500" stop="20261217105500" channel="3c71776c71f61d96">
+  <programme start="20261217085500" stop="20261217105000" channel="3c71776c71f61d96">
     <title lang="zh">神偷次世代</title>
+  </programme>
+  <programme start="20261217105000" stop="20261217125000" channel="3c71776c71f61d96">
+    <title lang="zh">新夜半驚魂</title>
+  </programme>
+  <programme start="20261217125000" stop="20261217145500" channel="3c71776c71f61d96">
+    <title lang="zh">我愛光頭</title>
+  </programme>
+  <programme start="20261217145500" stop="20261217170500" channel="3c71776c71f61d96">
+    <title lang="zh">賊美人</title>
+  </programme>
+  <programme start="20261217170500" stop="20261217191500" channel="3c71776c71f61d96">
+    <title lang="zh">通天大盜</title>
+  </programme>
+  <programme start="20261217191500" stop="20261217213500" channel="3c71776c71f61d96">
+    <title lang="zh">最後判決</title>
+  </programme>
+  <programme start="20261217213500" stop="20261217234000" channel="3c71776c71f61d96">
+    <title lang="zh">摩登笑探</title>
+  </programme>
+  <programme start="20261217234000" stop="20261218014500" channel="3c71776c71f61d96">
+    <title lang="zh">全家福</title>
+  </programme>
+  <programme start="20261218014500" stop="20261218040000" channel="3c71776c71f61d96">
+    <title lang="zh">齊天大聖西遊記</title>
+  </programme>
+  <programme start="20261218040000" stop="20261218050000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP6</title>
+  </programme>
+  <programme start="20261218050000" stop="20261218060000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP7</title>
+  </programme>
+  <programme start="20261218060000" stop="20261218085000" channel="3c71776c71f61d96">
+    <title lang="zh">獵首密令</title>
+  </programme>
+  <programme start="20261218085000" stop="20261218105000" channel="3c71776c71f61d96">
+    <title lang="zh">霹靂飛龍</title>
   </programme>
 </tv>
