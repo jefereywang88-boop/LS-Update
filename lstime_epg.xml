@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261215101500" stop="20261215121500" channel="3c71776c71f61d96">
-    <title lang="zh">新羔羊醫生</title>
-  </programme>
-  <programme start="20261215121500" stop="20261215142000" channel="3c71776c71f61d96">
-    <title lang="zh">特警屠龍</title>
-  </programme>
-  <programme start="20261215142000" stop="20261215163000" channel="3c71776c71f61d96">
-    <title lang="zh">賭聖2之街頭賭聖</title>
-  </programme>
-  <programme start="20261215163000" stop="20261215184500" channel="3c71776c71f61d96">
-    <title lang="zh">買兇拍人</title>
-  </programme>
-  <programme start="20261215184500" stop="20261215212000" channel="3c71776c71f61d96">
-    <title lang="zh">緊急迫降</title>
-  </programme>
-  <programme start="20261215212000" stop="20261215233000" channel="3c71776c71f61d96">
-    <title lang="zh">橫掃天下</title>
-  </programme>
-  <programme start="20261215233000" stop="20261216014500" channel="3c71776c71f61d96">
-    <title lang="zh">開心鬼放暑假</title>
-  </programme>
-  <programme start="20261216014500" stop="20261216040000" channel="3c71776c71f61d96">
-    <title lang="zh">最佳拍檔大顯神通</title>
-  </programme>
-  <programme start="20261216040000" stop="20261216050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP4</title>
-  </programme>
-  <programme start="20261216050000" stop="20261216060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP5</title>
-  </programme>
-  <programme start="20261216060000" stop="20261216083000" channel="3c71776c71f61d96">
-    <title lang="zh">汪洋中的一條船</title>
-  </programme>
-  <programme start="20261216083000" stop="20261216103000" channel="3c71776c71f61d96">
-    <title lang="zh">驚魂記</title>
-  </programme>
   <programme start="20261216103000" stop="20261216121500" channel="3c71776c71f61d96">
     <title lang="zh">廣州殺人王之人皮日記</title>
   </programme>
@@ -110,5 +74,38 @@
   </programme>
   <programme start="20261218085000" stop="20261218105000" channel="3c71776c71f61d96">
     <title lang="zh">霹靂飛龍</title>
+  </programme>
+  <programme start="20261218105000" stop="20261218124000" channel="3c71776c71f61d96">
+    <title lang="zh">滿清十大酷刑</title>
+  </programme>
+  <programme start="20261218124000" stop="20261218142500" channel="3c71776c71f61d96">
+    <title lang="zh">我們倆</title>
+  </programme>
+  <programme start="20261218142500" stop="20261218163000" channel="3c71776c71f61d96">
+    <title lang="zh">古惑女之決戰江湖</title>
+  </programme>
+  <programme start="20261218163000" stop="20261218183500" channel="3c71776c71f61d96">
+    <title lang="zh">超級學校霸王</title>
+  </programme>
+  <programme start="20261218183500" stop="20261218205000" channel="3c71776c71f61d96">
+    <title lang="zh">彎道鬼情人</title>
+  </programme>
+  <programme start="20261218205000" stop="20261218230500" channel="3c71776c71f61d96">
+    <title lang="zh">雙子神偷</title>
+  </programme>
+  <programme start="20261218230500" stop="20261219012500" channel="3c71776c71f61d96">
+    <title lang="zh">三人賊世界</title>
+  </programme>
+  <programme start="20261219012500" stop="20261219033500" channel="3c71776c71f61d96">
+    <title lang="zh">神龍賭聖之旗開得勝</title>
+  </programme>
+  <programme start="20261219033500" stop="20261219060000" channel="3c71776c71f61d96">
+    <title lang="zh">神探蒲松齡</title>
+  </programme>
+  <programme start="20261219060000" stop="20261219084000" channel="3c71776c71f61d96">
+    <title lang="zh">全面進化</title>
+  </programme>
+  <programme start="20261219084000" stop="20261219104000" channel="3c71776c71f61d96">
+    <title lang="zh">洩密者們</title>
   </programme>
 </tv>
