@@ -3,39 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261219110000" stop="20261219124000" channel="3c71776c71f61d96">
-    <title lang="zh">滿清十大酷刑之赤裸凌遲</title>
-  </programme>
-  <programme start="20261219124000" stop="20261219150000" channel="3c71776c71f61d96">
-    <title lang="zh">藍色情人</title>
-  </programme>
-  <programme start="20261219150000" stop="20261219170500" channel="3c71776c71f61d96">
-    <title lang="zh">咖哩玫瑰</title>
-  </programme>
-  <programme start="20261219170500" stop="20261219191000" channel="3c71776c71f61d96">
-    <title lang="zh">都市煞星</title>
-  </programme>
-  <programme start="20261219191000" stop="20261219210000" channel="3c71776c71f61d96">
-    <title lang="zh">猛鬼佛跳牆</title>
-  </programme>
-  <programme start="20261219210000" stop="20261219230500" channel="3c71776c71f61d96">
-    <title lang="zh">殺之戀</title>
-  </programme>
-  <programme start="20261219230500" stop="20261220013000" channel="3c71776c71f61d96">
-    <title lang="zh">金枝玉葉2</title>
-  </programme>
-  <programme start="20261220013000" stop="20261220033000" channel="3c71776c71f61d96">
-    <title lang="zh">流氓遇到兵</title>
-  </programme>
-  <programme start="20261220033000" stop="20261220060000" channel="3c71776c71f61d96">
-    <title lang="zh">錦衣衛</title>
-  </programme>
-  <programme start="20261220060000" stop="20261220081000" channel="3c71776c71f61d96">
-    <title lang="zh">樹大招風</title>
-  </programme>
-  <programme start="20261220081000" stop="20261220105000" channel="3c71776c71f61d96">
-    <title lang="zh">猜猜我是誰</title>
-  </programme>
   <programme start="20261220105000" stop="20261220124500" channel="3c71776c71f61d96">
     <title lang="zh">凶貓</title>
   </programme>
@@ -105,7 +72,43 @@
   <programme start="20261222060000" stop="20261222083000" channel="3c71776c71f61d96">
     <title lang="zh">人生大逆轉</title>
   </programme>
-  <programme start="20261222083000" stop="20261222103000" channel="3c71776c71f61d96">
+  <programme start="20261222083000" stop="20261222113500" channel="3c71776c71f61d96">
     <title lang="zh">多羅羅天下之戰</title>
+  </programme>
+  <programme start="20261222113500" stop="20261222133500" channel="3c71776c71f61d96">
+    <title lang="zh">新夜半驚魂</title>
+  </programme>
+  <programme start="20261222133500" stop="20261222153500" channel="3c71776c71f61d96">
+    <title lang="zh">靈幻童子</title>
+  </programme>
+  <programme start="20261222153500" stop="20261222173500" channel="3c71776c71f61d96">
+    <title lang="zh">飛虎精英之人間有情</title>
+  </programme>
+  <programme start="20261222173500" stop="20261222194000" channel="3c71776c71f61d96">
+    <title lang="zh">五福星撞鬼</title>
+  </programme>
+  <programme start="20261222194000" stop="20261222215000" channel="3c71776c71f61d96">
+    <title lang="zh">龍蛇馬羊猴雞狗</title>
+  </programme>
+  <programme start="20261222215000" stop="20261222235500" channel="3c71776c71f61d96">
+    <title lang="zh">大搜查之女</title>
+  </programme>
+  <programme start="20261222235500" stop="20261223020000" channel="3c71776c71f61d96">
+    <title lang="zh">每當變幻時</title>
+  </programme>
+  <programme start="20261223020000" stop="20261223040000" channel="3c71776c71f61d96">
+    <title lang="zh">求愛衝鋒隊</title>
+  </programme>
+  <programme start="20261223040000" stop="20261223050000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP9</title>
+  </programme>
+  <programme start="20261223050000" stop="20261223060000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP10</title>
+  </programme>
+  <programme start="20261223060000" stop="20261223080500" channel="3c71776c71f61d96">
+    <title lang="zh">情義我心知</title>
+  </programme>
+  <programme start="20261223080500" stop="20261223100500" channel="3c71776c71f61d96">
+    <title lang="zh">最後判決</title>
   </programme>
 </tv>
