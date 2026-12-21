@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261220105000" stop="20261220124500" channel="3c71776c71f61d96">
-    <title lang="zh">凶貓</title>
-  </programme>
-  <programme start="20261220124500" stop="20261220145500" channel="3c71776c71f61d96">
-    <title lang="zh">瘋狂大老千</title>
-  </programme>
-  <programme start="20261220145500" stop="20261220165500" channel="3c71776c71f61d96">
-    <title lang="zh">藍色霹靂火</title>
-  </programme>
-  <programme start="20261220165500" stop="20261220191000" channel="3c71776c71f61d96">
-    <title lang="zh">齊天大聖西遊記</title>
-  </programme>
-  <programme start="20261220191000" stop="20261220211500" channel="3c71776c71f61d96">
-    <title lang="zh">富貴逼人</title>
-  </programme>
-  <programme start="20261220211500" stop="20261220232000" channel="3c71776c71f61d96">
-    <title lang="zh">不可思異</title>
-  </programme>
-  <programme start="20261220232000" stop="20261221015000" channel="3c71776c71f61d96">
-    <title lang="zh">黃飛鴻之鐵雞鬥蜈蚣</title>
-  </programme>
-  <programme start="20261221015000" stop="20261221040000" channel="3c71776c71f61d96">
-    <title lang="zh">武術</title>
-  </programme>
-  <programme start="20261221040000" stop="20261221050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP7</title>
-  </programme>
-  <programme start="20261221050000" stop="20261221060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP8</title>
-  </programme>
-  <programme start="20261221060000" stop="20261221081500" channel="3c71776c71f61d96">
-    <title lang="zh">龍鳳鬥</title>
-  </programme>
-  <programme start="20261221081500" stop="20261221101000" channel="3c71776c71f61d96">
-    <title lang="zh">江湖接班人</title>
-  </programme>
   <programme start="20261221101000" stop="20261221120500" channel="3c71776c71f61d96">
     <title lang="zh">玫瑰的故事</title>
   </programme>
@@ -108,7 +72,43 @@
   <programme start="20261223060000" stop="20261223080500" channel="3c71776c71f61d96">
     <title lang="zh">情義我心知</title>
   </programme>
-  <programme start="20261223080500" stop="20261223100500" channel="3c71776c71f61d96">
+  <programme start="20261223080500" stop="20261223103000" channel="3c71776c71f61d96">
     <title lang="zh">最後判決</title>
+  </programme>
+  <programme start="20261223103000" stop="20261223122000" channel="3c71776c71f61d96">
+    <title lang="zh">猛鬼駕到</title>
+  </programme>
+  <programme start="20261223122000" stop="20261223142000" channel="3c71776c71f61d96">
+    <title lang="zh">紙盒藏屍</title>
+  </programme>
+  <programme start="20261223142000" stop="20261223163500" channel="3c71776c71f61d96">
+    <title lang="zh">最佳戰友</title>
+  </programme>
+  <programme start="20261223163500" stop="20261223185000" channel="3c71776c71f61d96">
+    <title lang="zh">又見阿郎</title>
+  </programme>
+  <programme start="20261223185000" stop="20261223210500" channel="3c71776c71f61d96">
+    <title lang="zh">新英雄本色</title>
+  </programme>
+  <programme start="20261223210500" stop="20261223234000" channel="3c71776c71f61d96">
+    <title lang="zh">王的偵探事件簿</title>
+  </programme>
+  <programme start="20261223234000" stop="20261224020000" channel="3c71776c71f61d96">
+    <title lang="zh">太陽武神</title>
+  </programme>
+  <programme start="20261224020000" stop="20261224040000" channel="3c71776c71f61d96">
+    <title lang="zh">跟我的前妻談戀愛</title>
+  </programme>
+  <programme start="20261224040000" stop="20261224050000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP10</title>
+  </programme>
+  <programme start="20261224050000" stop="20261224060000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP11</title>
+  </programme>
+  <programme start="20261224060000" stop="20261224082500" channel="3c71776c71f61d96">
+    <title lang="zh">再見瓦城</title>
+  </programme>
+  <programme start="20261224082500" stop="20261224102500" channel="3c71776c71f61d96">
+    <title lang="zh">不再讓你孤單</title>
   </programme>
 </tv>
