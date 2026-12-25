@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261224111000" stop="20261224130500" channel="3c71776c71f61d96">
-    <title lang="zh">狗急跳牆</title>
-  </programme>
-  <programme start="20261224130500" stop="20261224150000" channel="3c71776c71f61d96">
-    <title lang="zh">你OK我OK</title>
-  </programme>
-  <programme start="20261224150000" stop="20261224171000" channel="3c71776c71f61d96">
-    <title lang="zh">水滸傳之英雄本色</title>
-  </programme>
-  <programme start="20261224171000" stop="20261224190000" channel="3c71776c71f61d96">
-    <title lang="zh">東方三俠</title>
-  </programme>
-  <programme start="20261224190000" stop="20261224211000" channel="3c71776c71f61d96">
-    <title lang="zh">新天龍八部之天山童姥</title>
-  </programme>
-  <programme start="20261224211000" stop="20261224234000" channel="3c71776c71f61d96">
-    <title lang="zh">來不及對你說</title>
-  </programme>
-  <programme start="20261224234000" stop="20261225015500" channel="3c71776c71f61d96">
-    <title lang="zh">衝上雲霄</title>
-  </programme>
-  <programme start="20261225015500" stop="20261225040000" channel="3c71776c71f61d96">
-    <title lang="zh">倩女幽魂</title>
-  </programme>
-  <programme start="20261225040000" stop="20261225050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP11</title>
-  </programme>
-  <programme start="20261225050000" stop="20261225060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP12</title>
-  </programme>
-  <programme start="20261225060000" stop="20261225085500" channel="3c71776c71f61d96">
-    <title lang="zh">猛鬼大學：第2學期</title>
-  </programme>
-  <programme start="20261225085500" stop="20261225105000" channel="3c71776c71f61d96">
-    <title lang="zh">車手</title>
-  </programme>
   <programme start="20261225105000" stop="20261225125000" channel="3c71776c71f61d96">
     <title lang="zh">老么真命苦</title>
   </programme>
@@ -99,7 +63,40 @@
   <programme start="20261227060000" stop="20261227082000" channel="3c71776c71f61d96">
     <title lang="zh">真愛繞圈圈</title>
   </programme>
-  <programme start="20261227082000" stop="20261227102000" channel="3c71776c71f61d96">
+  <programme start="20261227082000" stop="20261227103500" channel="3c71776c71f61d96">
     <title lang="zh">犯罪現場</title>
+  </programme>
+  <programme start="20261227103500" stop="20261227124500" channel="3c71776c71f61d96">
+    <title lang="zh">色即是空</title>
+  </programme>
+  <programme start="20261227124500" stop="20261227152500" channel="3c71776c71f61d96">
+    <title lang="zh">天咒</title>
+  </programme>
+  <programme start="20261227152500" stop="20261227175500" channel="3c71776c71f61d96">
+    <title lang="zh">自梳</title>
+  </programme>
+  <programme start="20261227175500" stop="20261227202000" channel="3c71776c71f61d96">
+    <title lang="zh">月亮的秘密</title>
+  </programme>
+  <programme start="20261227202000" stop="20261227223500" channel="3c71776c71f61d96">
+    <title lang="zh">賭聖2之街頭賭聖</title>
+  </programme>
+  <programme start="20261227223500" stop="20261228010000" channel="3c71776c71f61d96">
+    <title lang="zh">海南雞飯</title>
+  </programme>
+  <programme start="20261228010000" stop="20261228040000" channel="3c71776c71f61d96">
+    <title lang="zh">成吉思汗：征服到地與海的盡頭</title>
+  </programme>
+  <programme start="20261228040000" stop="20261228050000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP12</title>
+  </programme>
+  <programme start="20261228050000" stop="20261228060000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP13</title>
+  </programme>
+  <programme start="20261228060000" stop="20261228080500" channel="3c71776c71f61d96">
+    <title lang="zh">我的殭屍女兒</title>
+  </programme>
+  <programme start="20261228080500" stop="20261228100500" channel="3c71776c71f61d96">
+    <title lang="zh">色情男女</title>
   </programme>
 </tv>
