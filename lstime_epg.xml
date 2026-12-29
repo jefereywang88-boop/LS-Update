@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261228101000" stop="20261228120500" channel="3c71776c71f61d96">
-    <title lang="zh">西楚霸王</title>
-  </programme>
-  <programme start="20261228120500" stop="20261228142000" channel="3c71776c71f61d96">
-    <title lang="zh">歡樂時光</title>
-  </programme>
-  <programme start="20261228142000" stop="20261228163000" channel="3c71776c71f61d96">
-    <title lang="zh">雙城故事</title>
-  </programme>
-  <programme start="20261228163000" stop="20261228184500" channel="3c71776c71f61d96">
-    <title lang="zh">最佳拍檔大顯神通</title>
-  </programme>
-  <programme start="20261228184500" stop="20261228213500" channel="3c71776c71f61d96">
-    <title lang="zh">詐欺獵人</title>
-  </programme>
-  <programme start="20261228213500" stop="20261228235000" channel="3c71776c71f61d96">
-    <title lang="zh">無間道</title>
-  </programme>
-  <programme start="20261228235000" stop="20261229014000" channel="3c71776c71f61d96">
-    <title lang="zh">我們倆</title>
-  </programme>
-  <programme start="20261229014000" stop="20261229040000" channel="3c71776c71f61d96">
-    <title lang="zh">棋王</title>
-  </programme>
-  <programme start="20261229040000" stop="20261229050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP13</title>
-  </programme>
-  <programme start="20261229050000" stop="20261229060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP14</title>
-  </programme>
-  <programme start="20261229060000" stop="20261229082500" channel="3c71776c71f61d96">
-    <title lang="zh">警賊黑白衝</title>
-  </programme>
-  <programme start="20261229082500" stop="20261229102000" channel="3c71776c71f61d96">
-    <title lang="zh">飛虎</title>
-  </programme>
   <programme start="20261229102000" stop="20261229123000" channel="3c71776c71f61d96">
     <title lang="zh">通天大盜</title>
   </programme>
@@ -108,7 +72,43 @@
   <programme start="20261231060000" stop="20261231082000" channel="3c71776c71f61d96">
     <title lang="zh">飆風特攻</title>
   </programme>
-  <programme start="20261231082000" stop="20261231102000" channel="3c71776c71f61d96">
+  <programme start="20261231082000" stop="20261231105500" channel="3c71776c71f61d96">
     <title lang="zh">富都青年</title>
+  </programme>
+  <programme start="20261231105500" stop="20261231125500" channel="3c71776c71f61d96">
+    <title lang="zh">黑社會2：以和為貴</title>
+  </programme>
+  <programme start="20261231125500" stop="20261231150000" channel="3c71776c71f61d96">
+    <title lang="zh">孤戀花</title>
+  </programme>
+  <programme start="20261231150000" stop="20261231171000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼咬鬼</title>
+  </programme>
+  <programme start="20261231171000" stop="20261231191500" channel="3c71776c71f61d96">
+    <title lang="zh">黃飛鴻之鬼腳七</title>
+  </programme>
+  <programme start="20261231191500" stop="20261231212500" channel="3c71776c71f61d96">
+    <title lang="zh">轟天龍虎會</title>
+  </programme>
+  <programme start="20261231212500" stop="20261231233500" channel="3c71776c71f61d96">
+    <title lang="zh">傲氣雄鷹</title>
+  </programme>
+  <programme start="20261231233500" stop="20270101015000" channel="3c71776c71f61d96">
+    <title lang="zh">沒女神探</title>
+  </programme>
+  <programme start="20270101015000" stop="20270101040000" channel="3c71776c71f61d96">
+    <title lang="zh">龍在哪裡</title>
+  </programme>
+  <programme start="20270101040000" stop="20270101050000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP16</title>
+  </programme>
+  <programme start="20270101050000" stop="20270101060000" channel="3c71776c71f61d96">
+    <title lang="zh">鬼語者 S1-EP17</title>
+  </programme>
+  <programme start="20270101060000" stop="20270101084000" channel="3c71776c71f61d96">
+    <title lang="zh">劍雨</title>
+  </programme>
+  <programme start="20270101084000" stop="20270101104000" channel="3c71776c71f61d96">
+    <title lang="zh">靈異豪宅</title>
   </programme>
 </tv>
