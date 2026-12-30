@@ -3,42 +3,6 @@
   <channel id="3c71776c71f61d96">
     <display-name>龍祥電影台</display-name>
   </channel>
-  <programme start="20261229102000" stop="20261229123000" channel="3c71776c71f61d96">
-    <title lang="zh">通天大盜</title>
-  </programme>
-  <programme start="20261229123000" stop="20261229144500" channel="3c71776c71f61d96">
-    <title lang="zh">開心鬼放暑假</title>
-  </programme>
-  <programme start="20261229144500" stop="20261229171000" channel="3c71776c71f61d96">
-    <title lang="zh">浪漫風暴</title>
-  </programme>
-  <programme start="20261229171000" stop="20261229192000" channel="3c71776c71f61d96">
-    <title lang="zh">最佳拍檔女皇密令</title>
-  </programme>
-  <programme start="20261229192000" stop="20261229213000" channel="3c71776c71f61d96">
-    <title lang="zh">齊天大聖西遊記</title>
-  </programme>
-  <programme start="20261229213000" stop="20261229234500" channel="3c71776c71f61d96">
-    <title lang="zh">彎道鬼情人</title>
-  </programme>
-  <programme start="20261229234500" stop="20261230015500" channel="3c71776c71f61d96">
-    <title lang="zh">東方不敗2風雲再起</title>
-  </programme>
-  <programme start="20261230015500" stop="20261230040000" channel="3c71776c71f61d96">
-    <title lang="zh">相見好</title>
-  </programme>
-  <programme start="20261230040000" stop="20261230050000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP14</title>
-  </programme>
-  <programme start="20261230050000" stop="20261230060000" channel="3c71776c71f61d96">
-    <title lang="zh">鬼語者 S1-EP15</title>
-  </programme>
-  <programme start="20261230060000" stop="20261230082500" channel="3c71776c71f61d96">
-    <title lang="zh">再見，在也不見</title>
-  </programme>
-  <programme start="20261230082500" stop="20261230110500" channel="3c71776c71f61d96">
-    <title lang="zh">來福大酒店</title>
-  </programme>
   <programme start="20261230110500" stop="20261230132500" channel="3c71776c71f61d96">
     <title lang="zh">龍虎大老千</title>
   </programme>
@@ -108,7 +72,40 @@
   <programme start="20270101060000" stop="20270101084000" channel="3c71776c71f61d96">
     <title lang="zh">劍雨</title>
   </programme>
-  <programme start="20270101084000" stop="20270101104000" channel="3c71776c71f61d96">
+  <programme start="20270101084000" stop="20270101104500" channel="3c71776c71f61d96">
     <title lang="zh">靈異豪宅</title>
+  </programme>
+  <programme start="20270101104500" stop="20270101124000" channel="3c71776c71f61d96">
+    <title lang="zh">上身</title>
+  </programme>
+  <programme start="20270101124000" stop="20270101143500" channel="3c71776c71f61d96">
+    <title lang="zh">新唐山大兄</title>
+  </programme>
+  <programme start="20270101143500" stop="20270101164500" channel="3c71776c71f61d96">
+    <title lang="zh">淚眼煞星</title>
+  </programme>
+  <programme start="20270101164500" stop="20270101184500" channel="3c71776c71f61d96">
+    <title lang="zh">小生發威</title>
+  </programme>
+  <programme start="20270101184500" stop="20270101211500" channel="3c71776c71f61d96">
+    <title lang="zh">紫雨風暴</title>
+  </programme>
+  <programme start="20270101211500" stop="20270101233000" channel="3c71776c71f61d96">
+    <title lang="zh">我愛夜來香</title>
+  </programme>
+  <programme start="20270101233000" stop="20270102013000" channel="3c71776c71f61d96">
+    <title lang="zh">千王</title>
+  </programme>
+  <programme start="20270102013000" stop="20270102033500" channel="3c71776c71f61d96">
+    <title lang="zh">回家的路</title>
+  </programme>
+  <programme start="20270102033500" stop="20270102060000" channel="3c71776c71f61d96">
+    <title lang="zh">頭文字D</title>
+  </programme>
+  <programme start="20270102060000" stop="20270102083500" channel="3c71776c71f61d96">
+    <title lang="zh">單身男女</title>
+  </programme>
+  <programme start="20270102083500" stop="20270102103500" channel="3c71776c71f61d96">
+    <title lang="zh">地嚇鐵</title>
   </programme>
 </tv>
